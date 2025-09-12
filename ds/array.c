@@ -25,20 +25,20 @@ int main() {
     for (i = 0; i < n; i++) {
         printf("%d ", arr[i]);
     }
-     printf("Enter position to delete (1 to %d-1): ", n);
+     printf("Enter position to delete (1 to %d): ", n);
     scanf("%d", &pos);
 
-    // Check if position is valid
+    
     if (pos < 1 || pos > n) {
         printf("Invalid position!\n");
     } else {
-        // Shift elements to left from the position
+        /
         for (i = pos - 1; i < n - 1; i++) {
             arr[i] = arr[i + 1];
         }
-        n--; // Reduce array size
+        n--;
 
-        // Display updated array
+        
         printf("Array after deletion:\n");
         for (i = 0; i < n; i++) {
             printf("%d ", arr[i]);

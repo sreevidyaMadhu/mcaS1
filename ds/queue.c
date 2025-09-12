@@ -35,11 +35,27 @@ void deque()
     }
 
 }
+void display() {
+    if (front == -1) {
+        printf("Queue is empty\n");
+        return;
+    }
+
+    printf("Queue elements: ");
+    int i = front;
+    while (1) {
+        printf("%d ", queue[i]);
+        if (i == rear)
+            break;
+        i++;
+    }
+    printf("\n");
+}
 int main()
 {
     int n;
     while (1) {
-        printf("\n1. enqueue  2. dequeue  3. Exit\n");
+        printf("\n1. enqueue  2. dequeue  3. display  4. Exit\n");
         scanf("%d", &n);
         switch (n) {
             case 1: {
@@ -53,6 +69,9 @@ int main()
                 deque();
                 break;
             case 3:
+                display();
+                break;
+            case 4:
                 exit(0);
             default:
                 printf("Invalid choice\n");
