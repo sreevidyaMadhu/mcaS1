@@ -1,7 +1,7 @@
 
 body {
     background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
-    font-family: Arial, Helvetica, sans-serif; /* web-safe fallback fonts */
+    font-family: Arial, Helvetica, sans-serif;
     color: #1a1a2e;
     margin: 40px auto;
     max-width: 900px;
@@ -33,7 +33,7 @@ h2:hover {
     cursor: pointer;
 }
 
-/* Paragraph styles */
+
 p {
     background: rgba(255, 255, 255, 0.85);
     padding: 15px 20px;
@@ -44,7 +44,7 @@ p {
     color: #0f3460;
 }
 
-/* Highlighted text */
+
 .highlight {
     background: linear-gradient(90deg, #e94560, #f9d423);
     -webkit-background-clip: text;
@@ -52,7 +52,7 @@ p {
     font-weight: 700;
 }
 
-/* Table styles */
+
 table {
     width: 100%;
     border-collapse: collapse;
@@ -76,7 +76,7 @@ th {
     font-weight: 700;
 }
 
-/* Image styling */
+
 img {
     max-width: 100%;
     border-radius: 15px;
@@ -85,7 +85,7 @@ img {
     margin: 20px auto;
 }
 
-/* Links styling */
+
 a {
     color: #e94560;
     text-decoration: none;
@@ -98,7 +98,7 @@ a:hover {
     text-decoration: underline;
 }
 
-/* Button styling */
+
 .button {
     display: inline-block;
     background-color: #e94560;
@@ -116,4 +116,5 @@ a:hover {
 .button:hover {
     background-color: #f9d423;
     color: #16213e;
-    box-shadow: 0 8px 20px rgba(249, 212, 
+    box-shadow: 0 8px 20px rgba(249, 212, 35, 0.6);
+}
